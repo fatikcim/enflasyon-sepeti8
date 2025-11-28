@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+beautifulsoup4
+requests
+xlsxwriter
+selenium
+webdriver-manager
